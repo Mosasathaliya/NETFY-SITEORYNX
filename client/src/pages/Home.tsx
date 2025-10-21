@@ -3,6 +3,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Badge } from "@/components/ui/badge";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { Globe, Zap, Cpu, Rocket } from "lucide-react";
+import { MaintenancePopup } from "@/components/MaintenancePopup";
 
 interface PricingModel {
   name: string;
@@ -134,6 +135,7 @@ export default function Home() {
 
   return (
     <div className="min-h-screen gradient-bg">
+      <MaintenancePopup />
       {/* Header */}
       <header className="border-b border-primary/20 backdrop-blur-sm sticky top-0 z-50 bg-background/80">
         <div className="container py-4">
