@@ -187,9 +187,6 @@ export default function Home() {
                           {t("model")}
                         </th>
                         <th className={`${language === "ar" ? "text-right" : "text-left"} py-3 px-4 font-semibold text-primary`}>
-                          {t("modelId")}
-                        </th>
-                        <th className={`${language === "ar" ? "text-right" : "text-left"} py-3 px-4 font-semibold text-primary`}>
                           {t("inputPrice")}
                         </th>
                         <th className={`${language === "ar" ? "text-right" : "text-left"} py-3 px-4 font-semibold text-primary`}>
@@ -205,9 +202,6 @@ export default function Home() {
                         <tr key={idx} className="border-b border-primary/10 hover:bg-primary/5 transition-colors">
                           <td className={`${language === "ar" ? "text-right" : "text-left"} py-3 px-4 font-medium`}>
                             {model.name}
-                          </td>
-                          <td className={`${language === "ar" ? "text-right" : "text-left"} py-3 px-4 text-muted-foreground font-mono text-sm`}>
-                            {model.modelId}
                           </td>
                           <td className={`${language === "ar" ? "text-right" : "text-left"} py-3 px-4 text-secondary font-semibold`}>
                             {model.inputPrice}
