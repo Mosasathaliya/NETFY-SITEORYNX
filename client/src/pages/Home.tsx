@@ -141,7 +141,7 @@ export default function Home() {
             <div className="flex items-center gap-4">
               <img 
                 src="/orenix-logo.jpg" 
-                alt="Orenix AI Labs" 
+                alt="Orynx AI Labs" 
                 className="h-12 w-12 rounded-lg object-cover"
               />
               <div>
@@ -335,7 +335,7 @@ export default function Home() {
           <p className="text-sm text-muted-foreground">{t("allPricesSAR")}</p>
           <p className="text-sm text-muted-foreground">{t("exchangeRate")} • {t("pricingNote")}</p>
           <p className="text-xs text-muted-foreground mt-4">
-            © 2025 Orenix AI Labs. All rights reserved.
+            © 2025 Orynx AI Labs. All rights reserved.
           </p>
         </div>
       </footer>

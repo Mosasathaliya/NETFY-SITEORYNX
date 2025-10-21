@@ -13,7 +13,7 @@ const LanguageContext = createContext<LanguageContextType | undefined>(undefined
 const translations = {
   en: {
     // Header
-    title: "ORENIX AI LABS",
+    title: "ORYNX AI LABS",
     subtitle: "AI Model Pricing Catalog",
     
     // Language toggle
@@ -36,16 +36,16 @@ const translations = {
     context: "Context",
     
     // Models
-    orenixFlash: "Orenix Flash",
-    orenixTurbo: "Orenix Turbo",
-    orenixCoderFlash: "Orenix Coder Flash",
-    orenixPlus: "Orenix Plus",
-    orenixCoderPlus: "Orenix Coder Plus",
-    orenixVisionPlus: "Orenix Vision Plus",
-    orenixMax: "Orenix Max",
-    orenixMaxLegacy: "Orenix Max Legacy",
-    orenixCoderUltimate: "Orenix Coder Ultimate",
-    orenixQuantumReasoning: "Orenix Quantum Reasoning",
+    orenixFlash: "Orynx Flash",
+    orenixTurbo: "Orynx Turbo",
+    orenixCoderFlash: "Orynx Coder Flash",
+    orenixPlus: "Orynx Plus",
+    orenixCoderPlus: "Orynx Coder Plus",
+    orenixVisionPlus: "Orynx Vision Plus",
+    orenixMax: "Orynx Max",
+    orenixMaxLegacy: "Orynx Max Legacy",
+    orenixCoderUltimate: "Orynx Coder Ultimate",
+    orenixQuantumReasoning: "Orynx Quantum Reasoning",
     
     // Example costs
     exampleCost: "Example Cost",
