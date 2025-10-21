@@ -51,12 +51,12 @@ export function MaintenancePopup() {
             {currentMessages.title}
           </DialogTitle>
           <DialogDescription className="text-center space-y-4 pt-4">
-            <p className="text-xl font-bold text-foreground">
+            <div className="text-xl font-bold text-foreground">
               {currentMessages.message}
-            </p>
-            <p className="text-muted-foreground">
+            </div>
+            <div className="text-muted-foreground">
               {currentMessages.description}
-            </p>
+            </div>
           </DialogDescription>
         </DialogHeader>
         <div className="flex justify-center pt-4">
