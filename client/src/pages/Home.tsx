@@ -313,31 +313,6 @@ export default function Home() {
           </Card>
         </section>
 
-        {/* API Configuration */}
-        <section className="space-y-6">
-          <h2 className="text-3xl font-bold text-center text-primary">{t("apiTitle")}</h2>
-          <Card className="card-glow border-primary/30 bg-card/50 backdrop-blur-sm">
-            <CardHeader>
-              <CardTitle className="text-primary">{t("apiTitle")}</CardTitle>
-              <CardDescription>{t("pricingNote")}</CardDescription>
-            </CardHeader>
-            <CardContent className="space-y-4">
-              <div className="space-y-2">
-                <label className="text-sm font-medium text-muted-foreground">{t("apiKey")}</label>
-                <div className="p-3 rounded-lg bg-muted/50 border border-primary/20 font-mono text-sm break-all">
-                  sk-177f788f227046a08b4e29c8f43ef8fb
-                </div>
-              </div>
-              <div className="space-y-2">
-                <label className="text-sm font-medium text-muted-foreground">{t("baseUrl")}</label>
-                <div className="p-3 rounded-lg bg-muted/50 border border-primary/20 font-mono text-sm break-all">
-                  https://dashscope-intl.aliyuncs.com/compatible-mode/v1
-                </div>
-              </div>
-            </CardContent>
-          </Card>
-        </section>
-
         {/* CTA Section */}
         <section className="text-center space-y-6 py-12">
           <div className="grid md:grid-cols-3 gap-6">
